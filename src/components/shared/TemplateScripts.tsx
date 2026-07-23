@@ -51,7 +51,7 @@ export function TemplateScripts() {
             <Script
                 id="gridx-jquery"
                 src="/assets/js/jquery-3.6.4.js"
-                strategy="beforeInteractive"
+                strategy="afterInteractive"
             />
 
             <Script
