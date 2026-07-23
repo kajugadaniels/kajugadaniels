@@ -15,21 +15,17 @@ export function CredentialSidebar() {
         >
             <div className="credential-sidebar text-center">
                 <div className="shadow-box">
-                    <Image
+                    <img
                         src="/assets/images/bg1.png"
                         alt=""
                         className="bg-img"
-                        width={500}
-                        height={600}
                         aria-hidden="true"
                     />
 
                     <div className="img-box">
-                        <Image
+                        <img
                             src="/assets/images/me.png"
                             alt={`${CREDENTIAL_PROFILE.name}, software engineer in Kigali`}
-                            width={224}
-                            height={224}
                             priority
                         />
                     </div>

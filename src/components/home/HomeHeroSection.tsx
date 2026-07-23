@@ -24,11 +24,9 @@ function HomeMarquee() {
                                     <b>
                                         {index % 2 === 0 ? "FEATURED WORK" : "PRODUCT BUILDING"}
                                     </b>{" "}
-                                    <Image
+                                    <img
                                         src="/assets/images/star1.svg"
                                         alt=""
-                                        width={16}
-                                        height={16}
                                         aria-hidden="true"
                                     />{" "}
                                 </span>
@@ -52,21 +50,17 @@ export function HomeHeroSection() {
                         aria-label={`Learn more about ${HOME_PROFILE.name}`}
                     />
 
-                    <Image
+                    <img
                         src="/assets/images/bg1.png"
                         alt=""
                         className="bg-img"
-                        width={600}
-                        height={600}
                         aria-hidden="true"
                     />
 
                     <div className="img-box">
-                        <Image
+                        <img
                             src="/assets/images/me.png"
                             alt={`${HOME_PROFILE.name}, software developer based in Kigali`}
-                            width={224}
-                            height={224}
                             priority
                         />
                     </div>
@@ -85,11 +79,9 @@ export function HomeHeroSection() {
                             className="about-btn"
                             aria-label={`Read ${HOME_PROFILE.name}'s professional profile`}
                         >
-                            <Image
+                            <img
                                 src="/assets/images/icon.svg"
                                 alt=""
-                                width={46}
-                                height={42}
                                 aria-hidden="true"
                             />
                         </Link>
@@ -110,20 +102,16 @@ export function HomeHeroSection() {
                                     aria-label="View professional credentials"
                                 />
 
-                                <Image
+                                <img
                                     src="/assets/images/bg1.png"
                                     alt=""
                                     className="bg-img"
-                                    width={500}
-                                    height={500}
                                     aria-hidden="true"
                                 />
 
-                                <Image
+                                <img
                                     src="/assets/images/sign.png"
                                     alt="KAJUGA Daniels signature"
-                                    width={224}
-                                    height={126}
                                 />
 
                                 <div className="d-flex align-items-center justify-content-between">
@@ -137,11 +125,9 @@ export function HomeHeroSection() {
                                         className="about-btn"
                                         aria-label="View credentials"
                                     >
-                                        <Image
+                                        <img
                                             src="/assets/images/icon.svg"
                                             alt=""
-                                            width={46}
-                                            height={42}
                                             aria-hidden="true"
                                         />
                                     </Link>
@@ -157,20 +143,16 @@ export function HomeHeroSection() {
                                     aria-label="View selected software projects"
                                 />
 
-                                <Image
+                                <img
                                     src="/assets/images/bg1.png"
                                     alt=""
                                     className="bg-img"
-                                    width={500}
-                                    height={500}
                                     aria-hidden="true"
                                 />
 
-                                <Image
+                                <img
                                     src="/assets/images/my-works.png"
                                     alt="Selected software projects"
-                                    width={224}
-                                    height={126}
                                 />
 
                                 <div className="d-flex align-items-center justify-content-between">
@@ -184,11 +166,9 @@ export function HomeHeroSection() {
                                         className="about-btn"
                                         aria-label="Explore selected projects"
                                     >
-                                        <Image
+                                        <img
                                             src="/assets/images/icon.svg"
                                             alt=""
-                                            width={46}
-                                            height={42}
                                             aria-hidden="true"
                                         />
                                     </Link>

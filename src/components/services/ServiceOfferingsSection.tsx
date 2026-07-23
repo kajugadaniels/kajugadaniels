@@ -9,21 +9,17 @@ import {
 function ServiceHeading() {
     return (
         <h1 className="section-heading" data-aos="fade-up">
-            <Image
+            <img
                 src="/assets/images/star-2.png"
                 alt=""
-                width={32}
-                height={32}
                 aria-hidden="true"
             />
 
             <span>Software Services</span>
 
-            <Image
+            <img
                 src="/assets/images/star-2.png"
                 alt=""
-                width={32}
-                height={32}
                 aria-hidden="true"
             />
         </h1>

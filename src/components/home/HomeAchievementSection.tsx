@@ -11,12 +11,10 @@ export function HomeAchievementSection() {
         <div className="row mt-24">
             <div className="col-md-6" data-aos="zoom-in">
                 <div className="about-client-box info-box shadow-box">
-                    <Image
+                    <img
                         src="/assets/images/bg1.png"
                         alt=""
                         className="bg-img"
-                        width={700}
-                        height={500}
                         aria-hidden="true"
                     />
 
@@ -70,21 +68,17 @@ export function HomeAchievementSection() {
                         aria-label={`Contact ${HOME_PROFILE.name}`}
                     />
 
-                    <Image
+                    <img
                         src="/assets/images/bg1.png"
                         alt=""
                         className="bg-img"
-                        width={700}
-                        height={500}
                         aria-hidden="true"
                     />
 
-                    <Image
+                    <img
                         src="/assets/images/icon2.png"
                         alt=""
                         className="star-icon"
-                        width={43}
-                        height={42}
                         aria-hidden="true"
                     />
 
@@ -99,11 +93,9 @@ export function HomeAchievementSection() {
                         className="about-btn"
                         aria-label="Start a conversation about a project"
                     >
-                        <Image
+                        <img
                             src="/assets/images/icon.svg"
                             alt=""
-                            width={46}
-                            height={42}
                             aria-hidden="true"
                         />
                     </Link>

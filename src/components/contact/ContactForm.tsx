@@ -74,20 +74,16 @@ export function ContactForm() {
             className="contact-form"
         >
             <div className="shadow-box">
-                <Image
+                <img
                     src="/assets/images/bg1.png"
                     alt=""
                     className="bg-img"
-                    width={800}
-                    height={700}
                     aria-hidden="true"
                 />
 
-                <Image
+                <img
                     src="/assets/images/icon3.png"
                     alt=""
-                    width={43}
-                    height={42}
                     aria-hidden="true"
                 />
 

@@ -13,12 +13,10 @@ export function ServiceProfileSection() {
                 <div className="d-flex profile-contact-credentials-wrap gap-24">
                     <div data-aos="zoom-in">
                         <div className="about-profile-box info-box shadow-box h-full">
-                            <Image
+                            <img
                                 src="/assets/images/bg1.png"
                                 alt=""
                                 className="bg-img"
-                                width={500}
-                                height={500}
                                 aria-hidden="true"
                             />
 
@@ -52,11 +50,9 @@ export function ServiceProfileSection() {
                                     rel="noopener noreferrer"
                                     aria-label="View LinkedIn profile"
                                 >
-                                    <Image
+                                    <img
                                         src="/assets/images/icon.svg"
                                         alt=""
-                                        width={46}
-                                        height={42}
                                         aria-hidden="true"
                                     />
                                 </Link>
@@ -72,21 +68,17 @@ export function ServiceProfileSection() {
                                 aria-label={`Contact ${SERVICE_PROFILE.name} about software engineering services`}
                             />
 
-                            <Image
+                            <img
                                 src="/assets/images/bg1.png"
                                 alt=""
                                 className="bg-img"
-                                width={700}
-                                height={500}
                                 aria-hidden="true"
                             />
 
-                            <Image
+                            <img
                                 src="/assets/images/icon2.png"
                                 alt=""
                                 className="star-icon"
-                                width={43}
-                                height={42}
                                 aria-hidden="true"
                             />
 
@@ -101,11 +93,9 @@ export function ServiceProfileSection() {
                                 className="about-btn"
                                 aria-label="Start a software project conversation"
                             >
-                                <Image
+                                <img
                                     src="/assets/images/icon.svg"
                                     alt=""
-                                    width={46}
-                                    height={42}
                                     aria-hidden="true"
                                 />
                             </Link>
@@ -120,20 +110,16 @@ export function ServiceProfileSection() {
                                 aria-label="View software engineering credentials"
                             />
 
-                            <Image
+                            <img
                                 src="/assets/images/bg1.png"
                                 alt=""
                                 className="bg-img"
-                                width={500}
-                                height={500}
                                 aria-hidden="true"
                             />
 
-                            <Image
+                            <img
                                 src="/assets/images/sign.png"
                                 alt={`${SERVICE_PROFILE.name} signature`}
-                                width={224}
-                                height={126}
                             />
 
                             <div className="d-flex align-items-center justify-content-between">
@@ -147,11 +133,9 @@ export function ServiceProfileSection() {
                                     className="about-btn"
                                     aria-label="View professional credentials"
                                 >
-                                    <Image
+                                    <img
                                         src="/assets/images/icon.svg"
                                         alt=""
-                                        width={46}
-                                        height={42}
                                         aria-hidden="true"
                                     />
                                 </Link>

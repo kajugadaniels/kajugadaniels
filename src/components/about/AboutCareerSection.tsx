@@ -20,12 +20,10 @@ function TimelineCard({
 }: TimelineCardProps) {
     return (
         <div className={`about-edc-exp ${className} shadow-box`}>
-            <Image
+            <img
                 src="/assets/images/bg1.png"
                 alt=""
                 className="bg-img"
-                width={700}
-                height={500}
                 aria-hidden="true"
             />
 
