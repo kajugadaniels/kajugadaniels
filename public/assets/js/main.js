@@ -8,11 +8,6 @@
         // $(document).on('click', '.header-area .navbar .close-menu', function() {
         //     $(".header-area .navbar").removeClass('active');
         // });
-
-        AOS.init({
-            duration: 1500,
-            once: true,
-        })
     });
 
 })(jQuery);
