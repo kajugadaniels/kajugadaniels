@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
-import { TemplateScripts } from "@/components/TemplateScripts";
+import { TemplateScripts } from "@/components/shared/TemplateScripts";
 
 import "./globals.css";
 
