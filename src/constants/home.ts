@@ -17,10 +17,10 @@ export interface HomeService {
 
 export const HOME_PROFILE = {
     name: "KAJUGA Daniels",
-    role: "Software Developer & Product Builder",
+    role: "Software Engineer & Full-Stack Developer",
     location: "Kigali, Rwanda",
     summary:
-        "I design and build reliable web, mobile, and backend products that solve practical problems for businesses and communities.",
+        "I am a software engineer and full-stack developer based in Kigali, Rwanda, building reliable web applications, mobile products, backend systems, APIs, and software platforms.",
     githubUrl: "https://github.com/kajugadaniels",
     linkedinUrl: "https://www.linkedin.com/in/kajuga-daniels",
     rankingUrl:
@@ -28,28 +28,29 @@ export const HOME_PROFILE = {
 } as const;
 
 export const HOME_MARQUEE_ITEMS = [
-    "WEB APPLICATIONS",
-    "MOBILE PRODUCTS",
+    "SOFTWARE ENGINEERING",
+    "FULL-STACK DEVELOPMENT",
     "BACKEND SYSTEMS",
-    "AI-POWERED TOOLS",
+    "MOBILE APPLICATIONS",
+    "AI INTEGRATIONS",
 ] as const;
 
 export const HOME_SERVICES: HomeService[] = [
     {
         icon: "iconoir-code",
-        label: "Web development",
+        label: "Full-stack development",
     },
     {
         icon: "iconoir-smartphone-device",
-        label: "Mobile development",
+        label: "Mobile application development",
     },
     {
         icon: "iconoir-database",
-        label: "Backend systems",
+        label: "Backend systems and APIs",
     },
     {
         icon: "iconoir-brain",
-        label: "AI integrations",
+        label: "AI-powered software integrations",
     },
 ];
 
