@@ -6,13 +6,17 @@ const eslintConfig = defineConfig([
   ...nextVitals,
   ...nextTs,
 
+  {
+    rules: {
+      "@next/next/no-img-element": "off",
+    },
+  },
+
   globalIgnores([
     ".next/**",
     "out/**",
     "build/**",
     "next-env.d.ts",
-
-    // Original template and third-party JavaScript files.
     "public/assets/js/**",
   ]),
 ]);
