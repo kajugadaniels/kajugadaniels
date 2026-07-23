@@ -1,8 +1,6 @@
-import Image from "next/image";
 import Link from "next/link";
 
 import {
-    SERVICE_PROFILE,
     SOFTWARE_SERVICES,
 } from "@/constants/services";
 
