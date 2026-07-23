@@ -21,30 +21,44 @@ export function HomeAchievementSection() {
                     />
 
                     <div className="clients d-flex align-items-start gap-24 justify-content-center">
-                        {HOME_STATISTICS.map((statistic) => (
-                            <div
-                                className="client-item"
-                                key={`${statistic.value}-${statistic.label}`}
-                            >
-                                <h1>{statistic.value}</h1>
+                        {HOME_STATISTICS.map((statistic, index) => {
+                            const content = (
+                                <>
+                                    <h1>{statistic.value}</h1>
 
-                                <p>
-                                    {statistic.label}
-                                    <br />
-                                    {statistic.secondaryLabel}
-                                </p>
-                            </div>
-                        ))}
+                                    <p>
+                                        {statistic.label}
+                                        <br />
+                                        {statistic.secondaryLabel}
+                                    </p>
+                                </>
+                            );
+
+                            if (index === 0) {
+                                return (
+                                    <Link
+                                        className="client-item"
+                                        href={HOME_PROFILE.rankingUrl}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        aria-label={`View ${HOME_PROFILE.name}'s GitHub ranking`}
+                                        key={`${statistic.value}-${statistic.label}`}
+                                    >
+                                        {content}
+                                    </Link>
+                                );
+                            }
+
+                            return (
+                                <div
+                                    className="client-item"
+                                    key={`${statistic.value}-${statistic.label}`}
+                                >
+                                    {content}
+                                </div>
+                            );
+                        })}
                     </div>
-
-                    <Link
-                        href={HOME_PROFILE.rankingUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label="View Rwanda GitHub contribution ranking"
-                    >
-                        View current ranking
-                    </Link>
                 </div>
             </div>
 
