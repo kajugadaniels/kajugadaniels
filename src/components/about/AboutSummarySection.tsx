@@ -18,7 +18,6 @@ export function AboutSummarySection() {
                         <img
                             src="/assets/images/me2.png"
                             alt={`${ABOUT_PROFILE.name}, software engineer in Kigali, Rwanda`}
-                            priority
                         />
                     </div>
                 </div>
@@ -32,7 +31,7 @@ export function AboutSummarySection() {
                         aria-hidden="true"
                     />
 
-                    <span>Professional Summary</span>
+                    <span>Self Summary</span>
 
                     <img
                         src="/assets/images/star-2.png"
@@ -50,7 +49,7 @@ export function AboutSummarySection() {
 
                     <p className="visually-hidden">{ABOUT_PROFILE.headline}</p>
 
-                    <h2>{ABOUT_PROFILE.name}</h2>
+                    <h2 style={{ color: 'white' }}>{ABOUT_PROFILE.name}</h2>
 
                     <p>{ABOUT_PROFILE.summary}</p>
 

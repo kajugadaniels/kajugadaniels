@@ -27,18 +27,18 @@ function TimelineCard({
                 aria-hidden="true"
             />
 
-            <h2>{title}</h2>
+            <h2 style={{ color: 'white', fontSize: '14px' }}>{title}</h2>
 
             <ul>
                 {items.map((item) => (
                     <li key={`${item.period}-${item.title}`}>
-                        <p className="date">{item.period}</p>
+                        <p className="date" style={{ fontSize: '13px' }}>{item.period}</p>
 
                         <h3>{item.title}</h3>
 
-                        <p className="type">{item.organization}</p>
+                        <p className="type" style={{ fontSize: '13px', marginBottom: '10px' }}>{item.organization}</p>
 
-                        {item.description && <p>{item.description}</p>}
+                        {item.description && <p style={{ fontSize: '12px' }}>{item.description}</p>}
 
                         {item.href && (
                             <Link
@@ -46,6 +46,7 @@ function TimelineCard({
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 aria-label={`View ${title.toLowerCase()} details on LinkedIn`}
+                                style={{ color: 'white', fontSize: '12px', textDecoration: 'underline' }}
                             >
                                 View details on LinkedIn
                             </Link>

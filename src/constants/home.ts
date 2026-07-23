@@ -20,7 +20,7 @@ export const HOME_PROFILE = {
     role: "Software Engineer & Full-Stack Developer",
     location: "Kigali, Rwanda",
     summary:
-        "I am a software engineer and full-stack developer based in Kigali, Rwanda, building reliable web applications, mobile products, backend systems, APIs, and software platforms.",
+        "I am a software engineer and full-stack developer based in Rwanda, building reliable software platforms.",
     githubUrl: "https://github.com/kajugadaniels",
     linkedinUrl: "https://www.linkedin.com/in/kajuga-daniels",
     rankingUrl:

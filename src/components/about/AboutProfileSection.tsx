@@ -40,7 +40,7 @@ export function AboutProfileSection() {
                             <div className="d-flex align-items-center justify-content-between">
                                 <div className="infos">
                                     <h4>Professional network</h4>
-                                    <h2>Profiles</h2>
+                                    <h2 style={{ color: 'white', fontSize: '20px' }}>Profiles</h2>
                                 </div>
 
                                 <Link
@@ -82,16 +82,16 @@ export function AboutProfileSection() {
                                 aria-hidden="true"
                             />
 
-                            <h2>
+                            <h1>
                                 Let&apos;s build
                                 <br />
-                                dependable <span>software.</span>
-                            </h2>
+                                something <span>valuable.</span>
+                            </h1>
 
                             <Link
                                 href="/contact"
                                 className="about-btn"
-                                aria-label="Start a software project conversation"
+                                aria-label="Start a conversation about a project"
                             >
                                 <img
                                     src="/assets/images/icon.svg"
@@ -125,7 +125,7 @@ export function AboutProfileSection() {
                             <div className="d-flex align-items-center justify-content-between">
                                 <div className="infos">
                                     <h4>Skills and background</h4>
-                                    <h2>Credentials</h2>
+                                    <h2 style={{ color: 'white', fontSize: '20px' }}>Credentials</h2>
                                 </div>
 
                                 <Link
