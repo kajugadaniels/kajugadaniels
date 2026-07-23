@@ -5,19 +5,21 @@ import { HomeHeroSection } from "@/components/home/HomeHeroSection";
 import { HomeServicesSection } from "@/components/home/HomeServicesSection";
 
 export const metadata: Metadata = {
-    title: "KAJUGA Daniels | Software Developer in Kigali, Rwanda",
+    title: "KAJUGA Daniels | Software Engineer in Kigali, Rwanda",
     description:
-        "Portfolio of KAJUGA Daniels, a Kigali-based software developer building web applications, mobile products, backend systems, and AI-powered tools.",
+        "Portfolio of KAJUGA Daniels, a software engineer and full-stack developer in Kigali building web applications, mobile products, backend systems, APIs, and AI-powered software.",
     keywords: [
         "KAJUGA Daniels",
-        "Kajuga Daniels portfolio",
+        "Kajuga Daniels",
+        "software engineer Rwanda",
+        "software engineer Kigali",
+        "full-stack developer Rwanda",
         "software developer Rwanda",
-        "software developer Kigali",
-        "web developer Rwanda",
-        "mobile application developer Rwanda",
-        "Next.js developer Rwanda",
         "backend developer Rwanda",
-        "AI developer Rwanda",
+        "Next.js developer Rwanda",
+        "mobile application developer Rwanda",
+        "API developer Rwanda",
+        "AI software developer Rwanda",
         "NEXCODE Africa",
     ],
     authors: [
@@ -28,20 +30,23 @@ export const metadata: Metadata = {
     ],
     creator: "KAJUGA Daniels",
     publisher: "KAJUGA Daniels",
-    category: "technology",
+    category: "Software Engineering",
+    alternates: {
+        canonical: "/",
+    },
     openGraph: {
         type: "profile",
-        title: "KAJUGA Daniels | Software Developer & Product Builder",
+        title: "KAJUGA Daniels | Software Engineer & Full-Stack Developer",
         description:
-            "Explore the software projects, technical experience, services, and professional profile of KAJUGA Daniels in Kigali, Rwanda.",
+            "Explore the software projects, technical experience, services, and professional profile of KAJUGA Daniels, a software engineer in Kigali, Rwanda.",
         siteName: "KAJUGA Daniels Portfolio",
         locale: "en_RW",
     },
     twitter: {
         card: "summary_large_image",
-        title: "KAJUGA Daniels | Software Developer & Product Builder",
+        title: "KAJUGA Daniels | Software Engineer & Full-Stack Developer",
         description:
-            "Software developer building practical web, mobile, backend, and AI-powered products from Kigali, Rwanda.",
+            "Software engineer building reliable web applications, mobile products, backend systems, APIs, and AI-powered software from Kigali, Rwanda.",
     },
     robots: {
         index: true,
@@ -63,8 +68,12 @@ export default function HomePage() {
                 className="about-area"
                 aria-labelledby="homepage-heading"
             >
-                <h1 id="homepage-heading" className="visually-hidden">
-                    KAJUGA Daniels — Software Developer and Product Builder
+                <h1
+                    id="homepage-heading"
+                    className="visually-hidden"
+                >
+                    KAJUGA Daniels — Software Engineer and Full-Stack Developer in Kigali,
+                    Rwanda
                 </h1>
 
                 <div className="container">
