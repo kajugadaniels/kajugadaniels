@@ -32,6 +32,8 @@ export function HomeServicesSection() {
                             <img
                                 src="/assets/images/github.png"
                                 alt="GitHub software repositories"
+                                width={126}
+                                height={126}
                             />
 
                             <div className="d-flex align-items-center justify-content-between">
