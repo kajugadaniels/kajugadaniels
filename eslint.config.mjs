@@ -12,6 +12,14 @@ const eslintConfig = defineConfig([
     },
   },
 
+  {
+    files: ["src/app/layout.tsx"],
+    rules: {
+      "@next/next/no-page-custom-font": "off",
+      "@next/next/no-css-tags": "off",
+    },
+  },
+
   globalIgnores([
     ".next/**",
     "out/**",
