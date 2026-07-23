@@ -1,204 +1,85 @@
 import type { Metadata } from "next";
 
+import { ContactDetails } from "@/components/contact/ContactDetails";
+import { ContactForm } from "@/components/contact/ContactForm";
+import { CONTACT_PROFILE } from "@/constants/contact";
+
 export const metadata: Metadata = {
-    title: "Contact",
+    title:
+        "Contact KAJUGA Daniels | Software Engineer in Rwanda",
     description:
-        "Contact David Henderson for web design, product design, and development projects.",
+        "Contact KAJUGA Daniels, a software engineer and full-stack developer in Kigali, Rwanda, for software development opportunities, technical collaborations, and product engineering projects.",
+    keywords: [
+        "contact KAJUGA Daniels",
+        "hire software engineer Rwanda",
+        "software engineer Kigali",
+        "full-stack developer Rwanda",
+        "software developer Kigali",
+        "Next.js developer Rwanda",
+        "NestJS developer Rwanda",
+        "Flutter developer Rwanda",
+        "backend developer Rwanda",
+        "software development Rwanda",
+    ],
+    authors: [
+        {
+            name: CONTACT_PROFILE.name,
+            url: CONTACT_PROFILE.linkedinUrl,
+        },
+    ],
+    creator: CONTACT_PROFILE.name,
+    category: "technology",
+    alternates: {
+        canonical: "/contact",
+    },
+    openGraph: {
+        type: "profile",
+        title:
+            "Contact KAJUGA Daniels | Software Engineer",
+        description:
+            "Start a conversation with KAJUGA Daniels about software engineering, full-stack development, technical collaboration, or product development.",
+        siteName: "KAJUGA Daniels Portfolio",
+        locale: "en_RW",
+    },
+    twitter: {
+        card: "summary_large_image",
+        title:
+            "Contact KAJUGA Daniels | Software Engineer",
+        description:
+            "Contact a Kigali-based software engineer for web, mobile, backend, API, and product development work.",
+    },
+    robots: {
+        index: true,
+        follow: true,
+        googleBot: {
+            index: true,
+            follow: true,
+            "max-image-preview": "large",
+            "max-snippet": -1,
+            "max-video-preview": -1,
+        },
+    },
 };
-
-const contactDetails = [
-    {
-        icon: "iconoir-mail",
-        label: "MAIL US",
-        lines: ["info@bluebase.com", "info@bluebase2.com"],
-        type: "email",
-    },
-    {
-        icon: "iconoir-phone",
-        label: "CONTACT US",
-        lines: ["+1 504-899-8221", "+1 504-749-5456"],
-        type: "phone",
-    },
-    {
-        icon: "iconoir-pin-alt",
-        label: "LOCATION",
-        lines: ["22 Baker Street, Texas", "United States", "W1U 3BW"],
-        type: "address",
-    },
-];
-
-const socialLinks = [
-    {
-        href: "#",
-        icon: "iconoir-dribbble",
-        label: "Dribbble",
-    },
-    {
-        href: "#",
-        icon: "iconoir-twitter",
-        label: "Twitter",
-    },
-    {
-        href: "#",
-        icon: "iconoir-instagram",
-        label: "Instagram",
-    },
-];
 
 export default function ContactPage() {
     return (
         <main className="main-aboutpage">
-            <section className="contact-area">
+            <section
+                className="contact-area"
+                aria-labelledby="contact-page-heading"
+            >
+                <h1
+                    id="contact-page-heading"
+                    className="visually-hidden"
+                >
+                    Contact KAJUGA Daniels, Software
+                    Engineer and Full-Stack Developer
+                </h1>
+
                 <div className="container">
                     <div className="gx-row d-flex justify-content-between gap-24">
-                        <div className="contact-infos">
-                            <h3 data-aos="fade-up">Contact Info</h3>
-
-                            <ul className="contact-details">
-                                {contactDetails.map((detail) => (
-                                    <li
-                                        className="d-flex align-items-center"
-                                        data-aos="zoom-in"
-                                        key={detail.label}
-                                    >
-                                        <div className="icon-box shadow-box">
-                                            <i className={detail.icon} />
-                                        </div>
-
-                                        <div className="right">
-                                            <span>{detail.label}</span>
-
-                                            {detail.type === "email" &&
-                                                detail.lines.map((line) => (
-                                                    <h4 key={line}>
-                                                        <a href={`mailto:${line}`}>{line}</a>
-                                                    </h4>
-                                                ))}
-
-                                            {detail.type === "phone" &&
-                                                detail.lines.map((line) => (
-                                                    <h4 key={line}>
-                                                        <a href={`tel:${line.replace(/\s/g, "")}`}>
-                                                            {line}
-                                                        </a>
-                                                    </h4>
-                                                ))}
-
-                                            {detail.type === "address" && (
-                                                <h4>
-                                                    {detail.lines.map((line, index) => (
-                                                        <span key={line}>
-                                                            {line}
-
-                                                            {index < detail.lines.length - 1 && <br />}
-                                                        </span>
-                                                    ))}
-                                                </h4>
-                                            )}
-                                        </div>
-                                    </li>
-                                ))}
-                            </ul>
-
-                            <h3 data-aos="fade-up">Social Info</h3>
-
-                            <ul
-                                className="social-links d-flex align-center"
-                                data-aos="zoom-in"
-                            >
-                                {socialLinks.map((socialLink) => (
-                                    <li key={socialLink.label}>
-                                        <a
-                                            className="shadow-box"
-                                            href={socialLink.href}
-                                            aria-label={socialLink.label}
-                                        >
-                                            <i className={socialLink.icon} />
-                                        </a>
-                                    </li>
-                                ))}
-                            </ul>
-                        </div>
-
-                        <div data-aos="zoom-in" className="contact-form">
-                            <div className="shadow-box">
-                                <img
-                                    src="/assets/images/bg1.png"
-                                    alt=""
-                                    className="bg-img"
-                                />
-
-                                <img
-                                    src="/assets/images/icon3.png"
-                                    alt=""
-                                />
-
-                                <h1>
-                                    Let&apos;s work <span>together.</span>
-                                </h1>
-
-                                <form method="POST" action="/api/contact">
-                                    <div
-                                        className="alert alert-success messenger-box-contact__msg"
-                                        style={{ display: "none" }}
-                                        role="alert"
-                                    >
-                                        Your message was sent successfully.
-                                    </div>
-
-                                    <div className="input-group">
-                                        <input
-                                            type="text"
-                                            name="fullName"
-                                            id="full-name"
-                                            placeholder="Name *"
-                                            autoComplete="name"
-                                            required
-                                        />
-                                    </div>
-
-                                    <div className="input-group">
-                                        <input
-                                            type="email"
-                                            name="email"
-                                            id="email"
-                                            placeholder="Email *"
-                                            autoComplete="email"
-                                            required
-                                        />
-                                    </div>
-
-                                    <div className="input-group">
-                                        <input
-                                            type="text"
-                                            name="subject"
-                                            id="subject"
-                                            placeholder="Your Subject *"
-                                            required
-                                        />
-                                    </div>
-
-                                    <div className="input-group">
-                                        <textarea
-                                            name="message"
-                                            id="message"
-                                            placeholder="Your Message *"
-                                            required
-                                        />
-                                    </div>
-
-                                    <div className="input-group">
-                                        <button
-                                            className="theme-btn submit-btn"
-                                            name="submit"
-                                            type="submit"
-                                        >
-                                            Send Message
-                                        </button>
-                                    </div>
-                                </form>
-                            </div>
-                        </div>
+                        <ContactDetails />
+                        <ContactForm />
                     </div>
                 </div>
             </section>
