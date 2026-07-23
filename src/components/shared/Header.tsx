@@ -4,7 +4,6 @@ import { usePathname } from "next/navigation";
 
 import { MAIN_NAVIGATION_ITEMS } from "@/constants/navigation";
 import { isActiveNavigationRoute } from "@/utils/navigation";
-import Image from "next/image";
 import Link from "next/link";
 
 export function Header() {
@@ -15,7 +14,7 @@ export function Header() {
             <div className="container">
                 <div className="gx-row d-flex align-items-center justify-content-between">
                     <Link href="/" className="logo">
-                        <Image
+                        <img
                             src="/assets/images/logo.svg"
                             alt="Logo"
                         />
