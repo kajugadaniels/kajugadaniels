@@ -1,16 +1,6 @@
-export interface HomeActionCardItem {
-    ariaLabel: string;
-    heading: string;
-    href: string;
-    image?: string;
-    imageAlt?: string;
+export interface HomeStatistic {
     label: string;
-    type: "blog" | "credentials" | "projects" | "services";
-}
-
-export interface HomeStatItem {
-    labelFirstLine: string;
-    labelSecondLine: string;
+    secondaryLabel: string;
     value: string;
 }
 
@@ -20,78 +10,76 @@ export interface HomeSocialLink {
     label: string;
 }
 
-export const HOME_ASSETS = {
-    background: "/assets/images/bg1.png",
-    buttonIcon: "/assets/images/icon.svg",
-    contactIcon: "/assets/images/icon2.png",
-    featuredStar: "/assets/images/star1.svg",
-    profileImage: "/assets/images/me.png",
+export interface HomeService {
+    icon: string;
+    label: string;
+}
+
+export const HOME_PROFILE = {
+    name: "KAJUGA Daniels",
+    role: "Software Developer & Product Builder",
+    location: "Kigali, Rwanda",
+    summary:
+        "I design and build reliable web, mobile, and backend products that solve practical problems for businesses and communities.",
+    githubUrl: "https://github.com/kajugadaniels",
+    linkedinUrl: "https://www.linkedin.com/in/kajuga-daniels",
+    rankingUrl:
+        "https://user-badge.committers.top/rwanda_private/kajugadaniels",
 } as const;
 
-export const HOME_ACTION_CARDS: HomeActionCardItem[] = [
-    {
-        ariaLabel: "Open credentials page",
-        heading: "Credentials",
-        href: "/credentials",
-        image: "/assets/images/sign.png",
-        imageAlt: "Signature",
-        label: "more about me",
-        type: "credentials",
-    },
-    {
-        ariaLabel: "Open projects page",
-        heading: "Projects",
-        href: "/works",
-        image: "/assets/images/my-works.png",
-        imageAlt: "My works",
-        label: "SHOWCASE",
-        type: "projects",
-    },
-    {
-        ariaLabel: "Open blog page",
-        heading: "GFonts",
-        href: "/blog",
-        image: "/assets/images/gfonts.png",
-        imageAlt: "GFonts",
-        label: "Blog",
-        type: "blog",
-    },
-    {
-        ariaLabel: "Open services page",
-        heading: "Services Offering",
-        href: "/service",
-        label: "specialization",
-        type: "services",
-    },
-];
+export const HOME_MARQUEE_ITEMS = [
+    "WEB APPLICATIONS",
+    "MOBILE PRODUCTS",
+    "BACKEND SYSTEMS",
+    "AI-POWERED TOOLS",
+] as const;
 
-export const HOME_STATS: HomeStatItem[] = [
+export const HOME_SERVICES: HomeService[] = [
     {
-        labelFirstLine: "Years",
-        labelSecondLine: "Experience",
-        value: "07",
+        icon: "iconoir-code",
+        label: "Web development",
     },
     {
-        labelFirstLine: "CLIENTS",
-        labelSecondLine: "WORLDWIDE",
-        value: "+125",
+        icon: "iconoir-smartphone-device",
+        label: "Mobile development",
     },
     {
-        labelFirstLine: "Total",
-        labelSecondLine: "Projects",
-        value: "+210",
+        icon: "iconoir-database",
+        label: "Backend systems",
+    },
+    {
+        icon: "iconoir-brain",
+        label: "AI integrations",
     },
 ];
 
 export const HOME_SOCIAL_LINKS: HomeSocialLink[] = [
     {
-        href: "#",
-        icon: "iconoir-dribbble",
-        label: "Dribbble profile",
+        href: HOME_PROFILE.githubUrl,
+        icon: "iconoir-github",
+        label: "GitHub",
     },
     {
-        href: "#",
-        icon: "iconoir-twitter",
-        label: "Twitter profile",
+        href: HOME_PROFILE.linkedinUrl,
+        icon: "iconoir-linkedin",
+        label: "LinkedIn",
+    },
+];
+
+export const HOME_STATISTICS: HomeStatistic[] = [
+    {
+        value: "#1",
+        label: "RWANDA PRIVATE",
+        secondaryLabel: "GITHUB RANKING",
+    },
+    {
+        value: "145+",
+        label: "PUBLIC",
+        secondaryLabel: "REPOSITORIES",
+    },
+    {
+        value: "40+",
+        label: "GITHUB",
+        secondaryLabel: "FOLLOWERS",
     },
 ];
