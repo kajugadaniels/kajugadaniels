@@ -1,5 +1,3 @@
-import Image from "next/image";
-
 import { ABOUT_PROFILE } from "@/constants/about";
 
 export function AboutSummarySection() {

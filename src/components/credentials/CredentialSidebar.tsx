@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 
 import {
@@ -26,7 +25,6 @@ export function CredentialSidebar() {
                         <img
                             src="/assets/images/me.png"
                             alt={`${CREDENTIAL_PROFILE.name}, software engineer in Kigali`}
-                            priority
                         />
                     </div>
 
