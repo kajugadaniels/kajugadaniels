@@ -1,39 +1,11 @@
 "use client";
 
 import { usePathname } from "next/navigation";
+
+import { MAIN_NAVIGATION_ITEMS } from "@/constants/navigation";
+import { isActiveNavigationRoute } from "@/utils/navigation";
+import Image from "next/image";
 import Link from "next/link";
-
-interface NavigationItem {
-    href: string;
-    label: string;
-}
-
-const navigationItems: NavigationItem[] = [
-    {
-        href: "/",
-        label: "Home",
-    },
-    {
-        href: "/about",
-        label: "About",
-    },
-    {
-        href: "/works",
-        label: "Works",
-    },
-    {
-        href: "/contact",
-        label: "Contact",
-    },
-];
-
-function isActiveRoute(pathname: string, href: string): boolean {
-    if (href === "/") {
-        return pathname === "/";
-    }
-
-    return pathname === href || pathname.startsWith(`${href}/`);
-}
 
 export function Header() {
     const pathname = usePathname();
@@ -43,33 +15,44 @@ export function Header() {
             <div className="container">
                 <div className="gx-row d-flex align-items-center justify-content-between">
                     <Link href="/" className="logo">
-                        <img src="/assets/images/logo.svg" alt="Logo" />
+                        <Image
+                            src="/assets/images/logo.svg"
+                            alt="Logo"
+                        />
                     </Link>
 
                     <nav className="navbar" aria-label="Main navigation">
                         <ul className="menu">
-                            {navigationItems.map((item) => (
-                                <li
-                                    className={
-                                        isActiveRoute(pathname, item.href) ? "active" : undefined
-                                    }
-                                    key={item.href}
-                                >
-                                    <Link href={item.href}>
-                                        {item.label}
-                                    </Link>
-                                </li>
-                            ))}
+                            {MAIN_NAVIGATION_ITEMS.map((item) => {
+                                const isActive = isActiveNavigationRoute(
+                                    pathname,
+                                    item.href,
+                                );
+
+                                return (
+                                    <li
+                                        className={isActive ? "active" : undefined}
+                                        key={item.href}
+                                    >
+                                        <a
+                                            href={item.href}
+                                            aria-current={isActive ? "page" : undefined}
+                                        >
+                                            {item.label}
+                                        </a>
+                                    </li>
+                                );
+                            })}
                         </ul>
 
-                        <Link href="/contact" className="theme-btn">
+                        <a href="/contact" className="theme-btn">
                             Let&apos;s talk
-                        </Link>
+                        </a>
                     </nav>
 
-                    <Link href="/contact" className="theme-btn">
+                    <a href="/contact" className="theme-btn">
                         Let&apos;s talk
-                    </Link>
+                    </a>
 
                     <div
                         className="show-menu"
