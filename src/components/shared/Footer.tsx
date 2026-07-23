@@ -1,23 +1,5 @@
+import { MAIN_NAVIGATION_ITEMS } from "@/constants/navigation";
 import Link from "next/link";
-
-const footerNavigationItems = [
-    {
-        href: "/",
-        label: "Home",
-    },
-    {
-        href: "/about",
-        label: "About",
-    },
-    {
-        href: "/works",
-        label: "Works",
-    },
-    {
-        href: "/contact",
-        label: "Contact",
-    },
-];
 
 export function Footer() {
     return (
@@ -25,21 +7,25 @@ export function Footer() {
             <div className="container">
                 <div className="footer-content text-center">
                     <Link href="/" className="logo">
-                        <img src="/assets/images/logo.svg" alt="Logo" />
+                        <img
+                            src="/assets/images/logo.svg"
+                            alt="Logo"
+                        />
                     </Link>
 
-                    <ul className="footer-menu">
-                        {footerNavigationItems.map((item) => (
-                            <li key={item.href}>
-                                <Link href={item.href}>
-                                    {item.label}
-                                </Link>
-                            </li>
-                        ))}
-                    </ul>
+                    <nav aria-label="Footer navigation">
+                        <ul className="footer-menu">
+                            {MAIN_NAVIGATION_ITEMS.map((item) => (
+                                <li key={item.href}>
+                                    <a href={item.href}>{item.label}</a>
+                                </li>
+                            ))}
+                        </ul>
+                    </nav>
 
                     <p className="copyright">
-                        &copy; All rights reserved by <span>WordPress River</span>
+                        &copy; All rights reserved by{" "}
+                        <span>WordPress River</span>
                     </p>
                 </div>
             </div>
