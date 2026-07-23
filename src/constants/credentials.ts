@@ -26,7 +26,7 @@ export interface CredentialSocialLink {
 }
 
 export const CREDENTIAL_PROFILE = {
-    name: "KAJUGA Daniels",
+    name: "Daniels KAJUGA",
     username: "@kajugadaniels",
     location: "Kigali, Rwanda",
     headline: "Software Engineer & Full-Stack Developer",

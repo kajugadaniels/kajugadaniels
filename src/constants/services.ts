@@ -12,7 +12,7 @@ export interface ServiceSocialLink {
 }
 
 export const SERVICE_PROFILE = {
-    name: "KAJUGA Daniels",
+    name: "Daniels KAJUGA",
     headline: "Software Engineer & Full-Stack Developer",
     location: "Kigali, Rwanda",
     summary:

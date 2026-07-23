@@ -5,12 +5,12 @@ import { AboutProfileSection } from "@/components/about/AboutProfileSection";
 import { AboutSummarySection } from "@/components/about/AboutSummarySection";
 
 export const metadata: Metadata = {
-    title: "About KAJUGA Daniels | Software Engineer in Rwanda",
+    title: "About Daniels KAJUGA | Software Engineer in Rwanda",
     description:
-        "Learn about KAJUGA Daniels, a software engineer and full-stack developer in Kigali building web applications, mobile products, backend systems, APIs, and scalable software platforms.",
+        "Learn about Daniels KAJUGA, a software engineer and full-stack developer in Kigali building web applications, mobile products, backend systems, APIs, and scalable software platforms.",
     keywords: [
-        "KAJUGA Daniels",
-        "Kajuga Daniels",
+        "Daniels KAJUGA",
+        "Daniels KAJUGA",
         "software engineer Rwanda",
         "software engineer Kigali",
         "full-stack developer Rwanda",
@@ -22,21 +22,21 @@ export const metadata: Metadata = {
     ],
     authors: [
         {
-            name: "KAJUGA Daniels",
+            name: "Daniels KAJUGA",
         },
     ],
-    creator: "KAJUGA Daniels",
+    creator: "Daniels KAJUGA",
     openGraph: {
         type: "profile",
-        title: "About KAJUGA Daniels | Software Engineer",
+        title: "About Daniels KAJUGA | Software Engineer",
         description:
-            "Discover the professional background, software-development experience, technical focus, and profiles of KAJUGA Daniels in Kigali, Rwanda.",
-        siteName: "KAJUGA Daniels Portfolio",
+            "Discover the professional background, software-development experience, technical focus, and profiles of Daniels KAJUGA in Kigali, Rwanda.",
+        siteName: "Daniels KAJUGA Portfolio",
         locale: "en_RW",
     },
     twitter: {
         card: "summary_large_image",
-        title: "About KAJUGA Daniels | Software Engineer",
+        title: "About Daniels KAJUGA | Software Engineer",
         description:
             "Software engineer and full-stack developer building dependable web, mobile, backend, and API solutions from Kigali, Rwanda.",
     },
@@ -60,7 +60,7 @@ export default function AboutPage() {
                     id="about-page-heading"
                     className="visually-hidden"
                 >
-                    About KAJUGA Daniels, Software Engineer and Full-Stack Developer
+                    About Daniels KAJUGA, Software Engineer and Full-Stack Developer
                 </h1>
 
                 <div className="container">

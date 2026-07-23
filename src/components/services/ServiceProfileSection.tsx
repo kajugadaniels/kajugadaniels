@@ -40,7 +40,7 @@ export function ServiceProfileSection() {
                             <div className="d-flex align-items-center justify-content-between">
                                 <div className="infos">
                                     <h4>Professional network</h4>
-                                    <h2>Profiles</h2>
+                                    <h2 style={{ color: 'white', fontSize: '20px' }}>Profiles</h2>
                                 </div>
 
                                 <Link
@@ -65,7 +65,7 @@ export function ServiceProfileSection() {
                             <Link
                                 className="overlay-link"
                                 href="/contact"
-                                aria-label={`Contact ${SERVICE_PROFILE.name} about software engineering services`}
+                                aria-label={`Contact ${SERVICE_PROFILE.name}`}
                             />
 
                             <img
@@ -82,16 +82,16 @@ export function ServiceProfileSection() {
                                 aria-hidden="true"
                             />
 
-                            <h2>
-                                Let&apos;s build
+                            <h1>
+                                Let&apos;s
                                 <br />
-                                dependable <span>software.</span>
-                            </h2>
+                                work <span>together.</span>
+                            </h1>
 
                             <Link
                                 href="/contact"
                                 className="about-btn"
-                                aria-label="Start a software project conversation"
+                                aria-label="Start a conversation about a project"
                             >
                                 <img
                                     src="/assets/images/icon.svg"
@@ -125,7 +125,7 @@ export function ServiceProfileSection() {
                             <div className="d-flex align-items-center justify-content-between">
                                 <div className="infos">
                                     <h4>Experience and skills</h4>
-                                    <h2>Credentials</h2>
+                                    <h2 style={{ color: 'white', fontSize: '20px' }}>Credentials</h2>
                                 </div>
 
                                 <Link

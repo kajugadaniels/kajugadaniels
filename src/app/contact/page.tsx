@@ -6,11 +6,11 @@ import { CONTACT_PROFILE } from "@/constants/contact";
 
 export const metadata: Metadata = {
     title:
-        "Contact KAJUGA Daniels | Software Engineer in Rwanda",
+        "Contact Daniels KAJUGA | Software Engineer in Rwanda",
     description:
-        "Contact KAJUGA Daniels, a software engineer and full-stack developer in Kigali, Rwanda, for software development opportunities, technical collaborations, and product engineering projects.",
+        "Contact Daniels KAJUGA, a software engineer and full-stack developer in Kigali, Rwanda, for software development opportunities, technical collaborations, and product engineering projects.",
     keywords: [
-        "contact KAJUGA Daniels",
+        "contact Daniels KAJUGA",
         "hire software engineer Rwanda",
         "software engineer Kigali",
         "full-stack developer Rwanda",
@@ -35,16 +35,16 @@ export const metadata: Metadata = {
     openGraph: {
         type: "profile",
         title:
-            "Contact KAJUGA Daniels | Software Engineer",
+            "Contact Daniels KAJUGA | Software Engineer",
         description:
-            "Start a conversation with KAJUGA Daniels about software engineering, full-stack development, technical collaboration, or product development.",
-        siteName: "KAJUGA Daniels Portfolio",
+            "Start a conversation with Daniels KAJUGA about software engineering, full-stack development, technical collaboration, or product development.",
+        siteName: "Daniels KAJUGA Portfolio",
         locale: "en_RW",
     },
     twitter: {
         card: "summary_large_image",
         title:
-            "Contact KAJUGA Daniels | Software Engineer",
+            "Contact Daniels KAJUGA | Software Engineer",
         description:
             "Contact a Kigali-based software engineer for web, mobile, backend, API, and product development work.",
     },
@@ -72,7 +72,7 @@ export default function ContactPage() {
                     id="contact-page-heading"
                     className="visually-hidden"
                 >
-                    Contact KAJUGA Daniels, Software
+                    Contact Daniels KAJUGA, Software
                     Engineer and Full-Stack Developer
                 </h1>
 

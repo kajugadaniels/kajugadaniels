@@ -1,5 +1,6 @@
 export type ContactDetailType =
-    | "location"
+    | "gmail"
+    | "phonenumber"
     | "profile";
 
 export interface ContactDetail {
@@ -17,9 +18,9 @@ export interface ContactSocialLink {
 }
 
 export const CONTACT_PROFILE = {
-    name: "KAJUGA Daniels",
+    name: "Daniels KAJUGA",
     headline: "Software Engineer & Full-Stack Developer",
-    location: "Kigali City, Rwanda",
+    gmail: "kajugadaniels@gmail.com",
     githubUrl: "https://github.com/kajugadaniels",
     linkedinUrl: "https://www.linkedin.com/in/kajuga-daniels",
     availability:
@@ -28,34 +29,39 @@ export const CONTACT_PROFILE = {
 
 export const CONTACT_DETAILS: ContactDetail[] = [
     {
-        href: CONTACT_PROFILE.linkedinUrl,
-        icon: "iconoir-linkedin",
-        label: "LINKEDIN",
+        icon: "iconoir-message",
+        label: "GMAIL",
         lines: [
-            "KAJUGA Daniels",
-            "Professional profile and direct messaging",
+            "kajugadanels@gmail.com",
         ],
-        type: "profile",
+        type: "gmail",
     },
     {
-        href: CONTACT_PROFILE.githubUrl,
-        icon: "iconoir-github",
-        label: "GITHUB",
+        icon: "iconoir-phone",
+        label: "Phone Number",
         lines: [
-            "@kajugadaniels",
-            "Projects, repositories, and technical work",
+            "+250 781 862 349",
         ],
-        type: "profile",
+        type: "phonenumber",
     },
-    {
-        icon: "iconoir-pin-alt",
-        label: "LOCATION",
-        lines: [
-            "Kigali City",
-            "Rwanda",
-        ],
-        type: "location",
-    },
+    // {
+    //     href: CONTACT_PROFILE.linkedinUrl,
+    //     icon: "iconoir-linkedin",
+    //     label: "LINKEDIN",
+    //     lines: [
+    //         "KAJUGA Daniels"
+    //     ],
+    //     type: "profile",
+    // },
+    // {
+    //     href: CONTACT_PROFILE.githubUrl,
+    //     icon: "iconoir-github",
+    //     label: "GITHUB",
+    //     lines: [
+    //         "@kajugadaniels"
+    //     ],
+    //     type: "profile",
+    // },
 ];
 
 export const CONTACT_SOCIAL_LINKS: ContactSocialLink[] = [

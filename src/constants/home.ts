@@ -16,7 +16,7 @@ export interface HomeService {
 }
 
 export const HOME_PROFILE = {
-    name: "KAJUGA Daniels",
+    name: "Daniels KAJUGA",
     role: "Software Engineer & Full-Stack Developer",
     location: "Kigali, Rwanda",
     summary:

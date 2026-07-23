@@ -87,13 +87,12 @@ export function ContactForm() {
                     aria-hidden="true"
                 />
 
-                <h2>
-                    Let&apos;s build reliable{" "}
-                    <span>software together.</span>
-                </h2>
+                <h1>
+                    Let&apos;s work <span>valuable.</span>
+                </h1>
 
                 <p className="visually-hidden">
-                    Send KAJUGA Daniels a message about a
+                    Send Daniels KAJUGA a message about a
                     software engineering opportunity,
                     collaboration, or technical project.
                 </p>

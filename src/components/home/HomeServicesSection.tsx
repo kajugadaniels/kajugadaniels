@@ -19,7 +19,7 @@ export function HomeServicesSection() {
                                 className="overlay-link"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                aria-label="View KAJUGA Daniels on GitHub"
+                                aria-label="View Daniels KAJUGA on GitHub"
                             />
 
                             <img

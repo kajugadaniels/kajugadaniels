@@ -9,7 +9,7 @@ import {
 export function ContactDetails() {
     return (
         <div className="contact-infos">
-            <h2 data-aos="fade-up">
+            <h2 data-aos="fade-up" style={{ color: 'white', fontSize: '16px', marginBottom: '20px' }}>
                 Contact Information
             </h2>
 
@@ -32,11 +32,12 @@ export function ContactDetails() {
 
                             {detail.type === "profile" && detail.href ? (
                                 <>
-                                    <h3>
+                                    <h3 style={{ color: 'white', fontSize: '14px' }}>
                                         <Link
                                             href={detail.href}
                                             target="_blank"
                                             rel="noopener noreferrer"
+                                            style={{ color: 'white', fontSize: '14px', marginBottom: '0' }}
                                         >
                                             {detail.lines[0]}
                                         </Link>
@@ -64,7 +65,7 @@ export function ContactDetails() {
                 ))}
             </ul>
 
-            <h2 data-aos="fade-up">
+            <h2 data-aos="fade-up" style={{ color: 'white', fontSize: '16px', marginBottom: '20px' }}>
                 Professional Profiles
             </h2>
 

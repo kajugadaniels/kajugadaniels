@@ -111,7 +111,7 @@ export function HomeHeroSection() {
 
                                 <img
                                     src="/assets/images/sign.png"
-                                    alt="KAJUGA Daniels signature"
+                                    alt="Daniels KAJUGA signature"
                                 />
 
                                 <div className="d-flex align-items-center justify-content-between">

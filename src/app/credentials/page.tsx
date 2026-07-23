@@ -15,12 +15,12 @@ import {
 } from "@/constants/credentials";
 
 export const metadata: Metadata = {
-    title: "Credentials | KAJUGA Daniels, Software Engineer",
+    title: "Credentials | Daniels KAJUGA, Software Engineer",
     description:
-        "Explore the software engineering experience, technical skills, education profile, open-source work, and professional recognition of KAJUGA Daniels in Kigali, Rwanda.",
+        "Explore the software engineering experience, technical skills, education profile, open-source work, and professional recognition of Daniels KAJUGA in Kigali, Rwanda.",
     keywords: [
-        "KAJUGA Daniels credentials",
-        "Kajuga Daniels experience",
+        "Daniels KAJUGA credentials",
+        "Daniels KAJUGA experience",
         "software engineer Rwanda",
         "full-stack developer Rwanda",
         "software developer Kigali",
@@ -43,17 +43,17 @@ export const metadata: Metadata = {
     },
     openGraph: {
         type: "profile",
-        title: "Credentials | KAJUGA Daniels",
+        title: "Credentials | Daniels KAJUGA",
         description:
             "Software engineering experience, technical expertise, education profile, open-source work, and recognition.",
-        siteName: "KAJUGA Daniels Portfolio",
+        siteName: "Daniels KAJUGA Portfolio",
         locale: "en_RW",
     },
     twitter: {
         card: "summary_large_image",
-        title: "Credentials | KAJUGA Daniels",
+        title: "Credentials | Daniels KAJUGA",
         description:
-            "Explore the experience, skills, open-source work, and professional background of software engineer KAJUGA Daniels.",
+            "Explore the experience, skills, open-source work, and professional background of software engineer Daniels KAJUGA.",
     },
     robots: {
         index: true,
@@ -79,7 +79,7 @@ export default function CredentialsPage() {
                     id="credentials-page-heading"
                     className="visually-hidden"
                 >
-                    Professional credentials of KAJUGA Daniels, Software Engineer and
+                    Professional credentials of Daniels KAJUGA, Software Engineer and
                     Full-Stack Developer
                 </h1>
 

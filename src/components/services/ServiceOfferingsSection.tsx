@@ -15,7 +15,7 @@ function ServiceHeading() {
                 aria-hidden="true"
             />
 
-            <span>Software Services</span>
+            <span>My Offerings</span>
 
             <img
                 src="/assets/images/star-2.png"
@@ -47,7 +47,7 @@ export function ServiceOfferingsSection() {
                                             aria-hidden="true"
                                         />
 
-                                        <Link href={`#${service.id}`}>
+                                        <Link href={`#${service.id}`} style={{ color: 'white', textTransform: 'uppercase', fontSize: '14px', fontWeight: '700' }}>
                                             {service.title}
                                         </Link>
                                     </li>
@@ -72,27 +72,11 @@ export function ServiceOfferingsSection() {
                                         id={service.id}
                                         key={service.id}
                                     >
-                                        <h2>{service.title}</h2>
+                                        <h2 style={{ fontSize: '15px' }}>{service.title}</h2>
 
                                         <p>{service.description}</p>
                                     </article>
                                 ))}
-                            </div>
-
-                            <div className="service-contact-action">
-                                <p>
-                                    Need a dependable software engineer for a new product,
-                                    existing platform, technical integration, or development
-                                    collaboration?
-                                </p>
-
-                                <Link
-                                    href="/contact"
-                                    className="theme-btn"
-                                    aria-label={`Contact ${SERVICE_PROFILE.name} about a software project`}
-                                >
-                                    Discuss Your Project
-                                </Link>
                             </div>
                         </div>
                     </div>

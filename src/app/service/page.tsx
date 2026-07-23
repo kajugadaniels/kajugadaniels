@@ -5,11 +5,11 @@ import { ServiceProfileSection } from "@/components/services/ServiceProfileSecti
 import { SERVICE_PROFILE } from "@/constants/services";
 
 export const metadata: Metadata = {
-    title: "Software Engineering Services | KAJUGA Daniels",
+    title: "Software Engineering Services | Daniels KAJUGA",
     description:
-        "Explore full-stack development, backend API engineering, mobile application development, and AI integration services offered by KAJUGA Daniels, a software engineer in Kigali, Rwanda.",
+        "Explore full-stack development, backend API engineering, mobile application development, and AI integration services offered by Daniels KAJUGA, a software engineer in Kigali, Rwanda.",
     keywords: [
-        "KAJUGA Daniels services",
+        "Daniels KAJUGA services",
         "software engineering services Rwanda",
         "full-stack developer Rwanda",
         "software developer Kigali",
@@ -33,15 +33,15 @@ export const metadata: Metadata = {
     },
     openGraph: {
         type: "website",
-        title: "Software Engineering Services | KAJUGA Daniels",
+        title: "Software Engineering Services | Daniels KAJUGA",
         description:
             "Professional full-stack, backend, mobile application, API, and AI integration services from Kigali, Rwanda.",
-        siteName: "KAJUGA Daniels Portfolio",
+        siteName: "Daniels KAJUGA Portfolio",
         locale: "en_RW",
     },
     twitter: {
         card: "summary_large_image",
-        title: "Software Engineering Services | KAJUGA Daniels",
+        title: "Software Engineering Services | Daniels KAJUGA",
         description:
             "Full-stack development, backend systems, mobile applications, and AI integration services.",
     },
@@ -69,7 +69,7 @@ export default function ServicePage() {
                     id="service-page-heading"
                     className="visually-hidden"
                 >
-                    Software engineering services offered by KAJUGA Daniels
+                    Software engineering services offered by Daniels KAJUGA
                 </h1>
 
                 <div className="container">
