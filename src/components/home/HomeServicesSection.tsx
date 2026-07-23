@@ -32,9 +32,9 @@ export function HomeServicesSection() {
                             />
 
                             <Image
-                                src="/assets/images/gfonts.png"
+                                src="/assets/images/github.png"
                                 alt="GitHub software repositories"
-                                width={224}
+                                width={126}
                                 height={126}
                             />
 

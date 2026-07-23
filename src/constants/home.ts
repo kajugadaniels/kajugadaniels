@@ -70,8 +70,8 @@ export const HOME_SOCIAL_LINKS: HomeSocialLink[] = [
 export const HOME_STATISTICS: HomeStatistic[] = [
     {
         value: "#1",
-        label: "RWANDA PRIVATE",
-        secondaryLabel: "GITHUB RANKING",
+        label: "GITHUB",
+        secondaryLabel: "RANKING",
     },
     {
         value: "145+",
