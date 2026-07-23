@@ -8,8 +8,10 @@ export function Footer() {
                 <div className="footer-content text-center">
                     <Link href="/" className="logo">
                         <img
-                            src="/assets/images/logo.svg"
+                            src="/assets/images/logo.png"
                             alt="Logo"
+                            width={100}
+                            height={20}
                         />
                     </Link>
 

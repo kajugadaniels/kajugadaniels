@@ -61,7 +61,6 @@ export function HomeHeroSection() {
                         <img
                             src="/assets/images/me.png"
                             alt={`${HOME_PROFILE.name}, software developer based in Kigali`}
-                            priority
                         />
                     </div>
 
@@ -112,6 +111,8 @@ export function HomeHeroSection() {
                                 <img
                                     src="/assets/images/sign.png"
                                     alt="Daniels KAJUGA signature"
+                                    width={200}
+                                    height={110}
                                 />
 
                                 <div className="d-flex align-items-center justify-content-between">
