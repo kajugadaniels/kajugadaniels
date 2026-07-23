@@ -1,278 +1,126 @@
 import type { Metadata } from "next";
 
+import { CredentialSidebar } from "@/components/credentials/CredentialSidebar";
+import {
+    CredentialRecognitionSection,
+    CredentialSkillsSection,
+} from "@/components/credentials/CredentialSkillsSection";
+import { CredentialTimelineSection } from "@/components/credentials/CredentialTimelineSection";
+import {
+    CREDENTIAL_EDUCATION,
+    CREDENTIAL_EXPERIENCE,
+    CREDENTIAL_PROFILE,
+    CREDENTIAL_RECOGNITION,
+    CREDENTIAL_SKILLS,
+} from "@/constants/credentials";
+
 export const metadata: Metadata = {
-    title: "Credentials",
+    title: "Credentials | KAJUGA Daniels, Software Engineer",
     description:
-        "Explore David Henderson's professional experience, education, skills, and awards.",
+        "Explore the software engineering experience, technical skills, education profile, open-source work, and professional recognition of KAJUGA Daniels in Kigali, Rwanda.",
+    keywords: [
+        "KAJUGA Daniels credentials",
+        "Kajuga Daniels experience",
+        "software engineer Rwanda",
+        "full-stack developer Rwanda",
+        "software developer Kigali",
+        "Next.js developer Rwanda",
+        "NestJS developer Rwanda",
+        "Flutter developer Rwanda",
+        "TypeScript developer Rwanda",
+        "NEXCODE Africa",
+    ],
+    authors: [
+        {
+            name: CREDENTIAL_PROFILE.name,
+            url: CREDENTIAL_PROFILE.linkedinUrl,
+        },
+    ],
+    creator: CREDENTIAL_PROFILE.name,
+    category: "technology",
+    alternates: {
+        canonical: "/credentials",
+    },
+    openGraph: {
+        type: "profile",
+        title: "Credentials | KAJUGA Daniels",
+        description:
+            "Software engineering experience, technical expertise, education profile, open-source work, and recognition.",
+        siteName: "KAJUGA Daniels Portfolio",
+        locale: "en_RW",
+    },
+    twitter: {
+        card: "summary_large_image",
+        title: "Credentials | KAJUGA Daniels",
+        description:
+            "Explore the experience, skills, open-source work, and professional background of software engineer KAJUGA Daniels.",
+    },
+    robots: {
+        index: true,
+        follow: true,
+        googleBot: {
+            index: true,
+            follow: true,
+            "max-image-preview": "large",
+            "max-snippet": -1,
+            "max-video-preview": -1,
+        },
+    },
 };
-
-interface ExperienceItem {
-    company: string;
-    description: string;
-    period: string;
-    title: string;
-}
-
-interface SkillItem {
-    description: string;
-    name: string;
-    value: string;
-}
-
-const experiences: ExperienceItem[] = [
-    {
-        company: "Bluebase Designs",
-        description:
-            "Sit amet luctussd fav venenatis, lectus magna fringilla inis urna, porttitor rhoncus dolor purus non enim praesent in elementum sahas facilisis leo, vel fringilla est ullamcorper eget nulla facilisi etisam dignissim diam quis enim lobortis viverra orci sagittis eu volutpat odio facilisis mauris sit.",
-        period: "2007 - 2017",
-        title: "Framer Designer & Developer",
-    },
-    {
-        company: "Larsen & Toubro",
-        description:
-            "Sit amet luctussd fav venenatis, lectus magna fringilla inis urna, porttitor rhoncus dolor purus non enim praesent in elementum sahas facilisis leo, vel fringilla est ullamcorper eget nulla facilisi etisam dignissim diam quis enim lobortis viverra orci sagittis eu volutpat odio facilisis mauris sit.",
-        period: "2017 - 2023",
-        title: "Front-End Developer",
-    },
-];
-
-const education: ExperienceItem[] = [
-    {
-        company: "University of California",
-        description:
-            "Sit amet luctussd fav venenatis, lectus magna fringilla inis urna, porttitor rhoncus dolor purus non enim praesent in elementum sahas facilisis leo, vel fringilla est ullamcorper eget nulla facilisi etisam dignissim diam quis enim lobortis viverra orci sagittis eu volutpat odio facilisis mauris sit.",
-        period: "2004 - 2007",
-        title: "Bachelor Degree in Psychology",
-    },
-    {
-        company: "University of Texas",
-        description:
-            "Sit amet luctussd fav venenatis, lectus magna fringilla inis urna, porttitor rhoncus dolor purus non enim praesent in elementum sahas facilisis leo, vel fringilla est ullamcorper eget nulla facilisi etisam dignissim diam quis enim lobortis viverra orci sagittis eu volutpat odio facilisis mauris sit.",
-        period: "2007 - 2009",
-        title: "Master Degree in Designing",
-    },
-];
-
-const skills: SkillItem[] = [
-    {
-        description: "Non enim praesent",
-        name: "JavaScript",
-        value: "85%",
-    },
-    {
-        description: "Non enim praesent",
-        name: "Python",
-        value: "78%",
-    },
-    {
-        description: "Non enim praesent",
-        name: "Figma",
-        value: "92%",
-    },
-    {
-        description: "Non enim praesent",
-        name: "WordPress",
-        value: "90%",
-    },
-    {
-        description: "Non enim praesent",
-        name: "React",
-        value: "81%",
-    },
-    {
-        description: "Non enim praesent",
-        name: "Adobe XD",
-        value: "87%",
-    },
-];
-
-const awards: SkillItem[] = [
-    {
-        description: "Non enim praesent",
-        name: "Bluebase",
-        value: "14 May 2020",
-    },
-    {
-        description: "Non enim praesent",
-        name: "Demble",
-        value: "26 June 2018",
-    },
-];
-
-const socialLinks = [
-    {
-        href: "#",
-        icon: "iconoir-dribbble",
-        label: "Dribbble",
-    },
-    {
-        href: "#",
-        icon: "iconoir-twitter",
-        label: "Twitter",
-    },
-    {
-        href: "#",
-        icon: "iconoir-instagram",
-        label: "Instagram",
-    },
-    {
-        href: "#",
-        icon: "iconoir-facebook-tag",
-        label: "Facebook",
-    },
-];
-
-interface CredentialTimelineProps {
-    className: string;
-    items: ExperienceItem[];
-    title: string;
-}
-
-function CredentialTimeline({
-    className,
-    items,
-    title,
-}: CredentialTimelineProps) {
-    return (
-        <div className={`credential-edc-exp ${className}`}>
-            <h2 data-aos="fade-up">{title}</h2>
-
-            {items.map((item) => (
-                <div
-                    className="credential-edc-exp-item"
-                    data-aos="zoom-in"
-                    key={`${item.period}-${item.title}`}
-                >
-                    <h4>{item.period}</h4>
-                    <h3>{item.title}</h3>
-                    <h5>{item.company}</h5>
-                    <p>{item.description}</p>
-                </div>
-            ))}
-        </div>
-    );
-}
-
-interface SkillGridProps {
-    className?: string;
-    items: SkillItem[];
-    title: string;
-}
-
-function SkillGrid({ className = "", items, title }: SkillGridProps) {
-    return (
-        <div className={`skills-wrap ${className}`.trim()}>
-            <h2 data-aos="fade-up">{title}</h2>
-
-            <div className="d-grid skill-items gap-24 flex-wrap">
-                {items.map((item) => (
-                    <div
-                        className="skill-item"
-                        data-aos="zoom-in"
-                        key={`${item.name}-${item.value}`}
-                    >
-                        <span className="percent">{item.value}</span>
-                        <h3 className="name">{item.name}</h3>
-                        <p>{item.description}</p>
-                    </div>
-                ))}
-            </div>
-        </div>
-    );
-}
 
 export default function CredentialsPage() {
     return (
         <main className="main-aboutpage">
-            <section className="credential-area">
+            <section
+                className="credential-area"
+                aria-labelledby="credentials-page-heading"
+            >
+                <h1
+                    id="credentials-page-heading"
+                    className="visually-hidden"
+                >
+                    Professional credentials of KAJUGA Daniels, Software Engineer and
+                    Full-Stack Developer
+                </h1>
+
                 <div className="container">
                     <div className="gx-row d-flex">
-                        <aside
-                            className="credential-sidebar-wrap"
-                            data-aos="zoom-in"
-                        >
-                            <div className="credential-sidebar text-center">
-                                <div className="shadow-box">
-                                    <img
-                                        src="/assets/images/bg1.png"
-                                        alt=""
-                                        className="bg-img"
-                                    />
-
-                                    <div className="img-box">
-                                        <img
-                                            src="/assets/images/me.png"
-                                            alt="David Henderson"
-                                        />
-                                    </div>
-
-                                    <h2>David Henderson</h2>
-                                    <p>@davidhenderson</p>
-
-                                    <ul className="social-links d-flex justify-content-center">
-                                        {socialLinks.map((socialLink) => (
-                                            <li key={socialLink.label}>
-                                                <a
-                                                    href={socialLink.href}
-                                                    aria-label={socialLink.label}
-                                                >
-                                                    <i className={socialLink.icon} />
-                                                </a>
-                                            </li>
-                                        ))}
-                                    </ul>
-
-                                    <a href="/contact" className="theme-btn">
-                                        Contact Me
-                                    </a>
-                                </div>
-                            </div>
-                        </aside>
+                        <CredentialSidebar />
 
                         <div className="credential-content flex-1">
-                            <div
+                            <section
                                 className="credential-about"
                                 data-aos="zoom-in"
+                                aria-labelledby="credentials-about-heading"
                             >
-                                <h2>About Me</h2>
+                                <h2 id="credentials-about-heading">
+                                    Professional Profile
+                                </h2>
 
-                                <p>
-                                    Sit amet luctussd fav venenatis, lectus magna fringilla inis
-                                    urna, porttitor rhoncus dolor purus non enim praesent in
-                                    elementum sahas facilisis leo, vel fringilla est ullamcorper
-                                    eget nulla facilisi etisam dignissim diam quis enim lobortis
-                                    viverra orci sagittis eu volutpat odio facilisis mauris sit.
-                                </p>
+                                <p>{CREDENTIAL_PROFILE.summary}</p>
 
-                                <p>
-                                    Scelerisque fermentum duisi faucibus in ornare quam sisd sit
-                                    amet luctussd fav venenatis, lectus magna fringilla zac urna,
-                                    porttitor rhoncus dolor purus non enim praesent cuz elementum
-                                    sahas facilisis leot.
-                                </p>
-                            </div>
+                                <p>{CREDENTIAL_PROFILE.approach}</p>
+                            </section>
 
-                            <CredentialTimeline
+                            <CredentialTimelineSection
                                 className="credential-experience"
-                                items={experiences}
+                                items={CREDENTIAL_EXPERIENCE}
                                 title="Experience"
                             />
 
-                            <CredentialTimeline
+                            <CredentialTimelineSection
                                 className="credential-education"
-                                items={education}
+                                items={CREDENTIAL_EDUCATION}
                                 title="Education"
                             />
 
-                            <SkillGrid
-                                items={skills}
-                                title="Skills"
+                            <CredentialSkillsSection
+                                items={CREDENTIAL_SKILLS}
+                                title="Technical Skills"
                             />
 
-                            <SkillGrid
-                                className="awards-wrap"
-                                items={awards}
-                                title="Awards"
+                            <CredentialRecognitionSection
+                                items={CREDENTIAL_RECOGNITION}
                             />
                         </div>
                     </div>
