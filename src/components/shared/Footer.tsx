@@ -26,8 +26,7 @@ export function Footer() {
                     </nav>
 
                     <p className="copyright">
-                        &copy; All rights reserved by{" "}
-                        <span>WordPress River</span>
+                        &copy;kajugadaniels
                     </p>
                 </div>
             </div>

@@ -9,8 +9,8 @@ import "./globals.css";
 
 export const metadata: Metadata = {
     title: {
-        default: "Gridx - Personal Portfolio",
-        template: "%s | Gridx",
+        default: "Daniels KAJUGA - Personal Portfolio",
+        template: "%s | Daniels KAJUGA",
     },
     description: "Personal portfolio website",
 };
